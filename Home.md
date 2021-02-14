@@ -1,6 +1,6 @@
 Welcome to the Computer_graphics wiki!
 
-Assignment1
-Assignment2
-Assignment3
+Assignment1<br>
+Assignment2<br>
+Assignment3<br>
 final
