@@ -15,9 +15,11 @@
 
     B. OpenGL matrix stack을 사용하여 hierachcal model 애니메이션 만들기
        i. 실행화면 예시( 초기 시행 시 (0, 0, 0)을 target point로 하고있다.)
-[img example]
+
+<img src="https://github.com/yeonsoochoi/Computer_graphics/blob/main/Assignment1/wiki_example_img.png" width="500">
 
        ii. 계층적 구조
+
 <img src="https://github.com/yeonsoochoi/Computer_graphics/blob/main/Assignment1/wiki_Hierarchical%20structure_img.png" width="500">
 
        iii. model을 시간 t에 따라 zx평명 위를 회전하게 한다.
