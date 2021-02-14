@@ -18,7 +18,7 @@
 [img example]
 
        ii. 계층적 구조
-[img 계층적 구조]
+<img src="https://github.com/yeonsoochoi/Computer_graphics/blob/main/Assignment1/wiki_Hierarchical%20structure_img.png" width="500">
 
        iii. model을 시간 t에 따라 zx평명 위를 회전하게 한다.
 
